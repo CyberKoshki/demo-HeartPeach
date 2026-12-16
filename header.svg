@@ -1,0 +1,15 @@
+<svg width="100%" height="200" viewBox="0 0 800 200" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="peachGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFB085">
+        <animate attributeName="stop-color" values="#FFB085;#FF7E67;#FF9A8B;#FFB085" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#FF7E67">
+        <animate attributeName="stop-color" values="#FF7E67;#FF9A8B;#FFB085;#FF7E67" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="200" rx="20" fill="url(#peachGrad)" />
+  <text x="50%" y="46%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="bold">PeachBeat</text>
+  <text x="50%" y="70%" dominant-baseline="middle" text-anchor="middle" fill="#FFF5F0" font-family="system-ui, -apple-system, sans-serif" font-size="16">Считай калории с любовью, а не со стрессом</text>
+</svg>
