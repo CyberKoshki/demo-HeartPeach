@@ -1,0 +1,24 @@
+name = "food-diary-c0r-proxy"
+main = "src/index.js"
+compatibility_date = "2026-12-16"
+workers_dev = true
+
+[limits]
+cpu_ms = 10
+
+[secrets]
+required = ["C0R_API_KEY"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "food-diary-c0r-proxy-quota"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[[ratelimits]]
+name = "C0R_RATE_LIMITER"
+namespace_id = "438271560"
+
+  [ratelimits.simple]
+  limit = 30
+  period = 60

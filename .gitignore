@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+local.properties
+*.iml
+/build/
+/app/build/
+node_modules/
+backend/c0r-proxy/.dev.vars
+backend/c0r-proxy/.dev.vars.*
+.kotlin/
+**/build/
+.env
+.env.*
+*.jks
+*.keystore
